@@ -1,0 +1,6 @@
+entity Student {
+  studentName String required,
+  className String required
+}
+
+

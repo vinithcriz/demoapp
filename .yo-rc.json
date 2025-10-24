@@ -1,0 +1,33 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authenticationType": "jwt",
+    "baseName": "demo",
+    "buildTool": "maven",
+    "cacheProvider": null,
+    "clientFramework": "react",
+    "clientTestFrameworks": [],
+    "clientTheme": "none",
+    "creationTimestamp": 1759571578739,
+    "databaseType": "mongodb",
+    "devDatabaseType": null,
+    "enableHibernateCache": null,
+    "enableTranslation": false,
+    "entities": ["Student"],
+    "feignClient": null,
+    "jhipsterVersion": "8.11.0",
+    "jwtSecretKey": "YzM2ZWMxZmVkMWZlNjRiNDY0NjljMzE4MmRjOTc4NjdiNTZjZmM3OWY0YjQ5ZDA2NWM5YjJlYTQ3NjNiMWMxZTQ3NTY2MGI0ZjM3YzI1YTBmMjkxOTcwNzRiZDEwMjE4MTZjZDJkNTdiYWViYmM5OTQ5ODAyZmI0OWFkYjIwOTQ=",
+    "lastLiquibaseTimestamp": 1759572624000,
+    "microfrontend": null,
+    "microfrontends": [],
+    "nativeLanguage": "en",
+    "packageName": "com.mycompany.myapp",
+    "prodDatabaseType": null,
+    "reactive": true,
+    "serverPort": null,
+    "serviceDiscoveryType": null,
+    "syncUserWithIdp": null,
+    "testFrameworks": [],
+    "withAdminUi": true
+  }
+}

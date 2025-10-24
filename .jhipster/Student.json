@@ -1,0 +1,21 @@
+{
+  "annotations": {
+    "changelogDate": "20251004101024"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "studentName",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "className",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    }
+  ],
+  "name": "Student",
+  "relationships": [],
+  "searchEngine": "no"
+}

@@ -1,0 +1,92 @@
+.student-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2); /* background gradient */
+  color: #fff;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+.student-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.student-page .page-header h1 {
+  margin: 0;
+}
+
+.student-page .page-header .header-actions > * {
+  margin-left: 0.75rem;
+}
+
+.student-page .page-body {
+  display: flex;
+  flex: 1;
+  padding: 1.5rem 2rem;
+}
+
+.student-page .page-body .sidebar {
+  width: 250px;
+  margin-right: 1.5rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #fff;
+}
+
+.student-page .page-body .sidebar .filter-section h3 {
+  margin-top: 0;
+}
+
+.student-page .page-body .content-area {
+  flex: 1;
+}
+
+.student-page .page-body .content-area .table-container {
+  padding: 1rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  overflow-x: auto;
+}
+
+.student-page .page-body .content-area .table-container .glassy-table {
+  width: 100%;
+}
+
+.student-page .page-body .content-area .table-container .glassy-table .table-header {
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+}
+
+.student-page .page-body .content-area .table-container .glassy-table .table-row {
+  transition: background-color 0.3s;
+}
+
+.student-page .page-body .content-area .table-container .glassy-table .table-row:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.student-page .page-body .content-area .table-container .glassy-table th,
+.student-page .page-body .content-area .table-container .glassy-table td {
+  vertical-align: middle;
+  padding: 0.75rem;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.student-page .page-footer {
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
