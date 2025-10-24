@@ -24,7 +24,7 @@ export const StudentDetail = () => {
         <h2 data-cy="studentDetailsHeading">Student</h2>
         <dl className="jh-entity-details">
           <dt>
-            <span id="id">ID</span>
+            <span id="id">IDs</span>
           </dt>
           <dd>{studentEntity.id}</dd>
           <dt>
